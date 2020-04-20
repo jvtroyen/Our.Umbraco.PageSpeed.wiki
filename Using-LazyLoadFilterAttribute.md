@@ -1,6 +1,10 @@
 The LazyLoadFilterAttribute can be used to decorate your MVC controller.
 
-It serves two functions
+<div class="highlight highlight-source-cs"><pre>[<span class="pl-en">LazyLoadFilter</span>]
+<span class="pl-k">public class</span> <span class="pl-en">MyController</span>
+{ }</pre></div>
+
+It serves two functions:
 
 ### 1. Add LazyLoad to all images
 Using the LazyLoadFilter-attribute on your MVC-controller, you indicate that you want all rendered HTML to have their img-tags processed.
