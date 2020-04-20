@@ -22,7 +22,4 @@ Example:
 
 will be modified to be
 
-`<picture>
-  <source type="image/webp" src="image.png?format=webp&quality=70" />
-  <source src="image.png" />
-</picture>`
+`<picture>   <source type="image/webp" src="image.png?format=webp&quality=70" />   <source src="image.png" /> </picture>`
