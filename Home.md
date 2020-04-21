@@ -13,7 +13,7 @@ With LazySizes, you can lazyload all your images. All you need to do is convert 
 BUT, you can only control the code of your own components. What about rich-text fields where content editors can plug any picture they want?
 
 ## Capabilities
-* use the [LazyLoadFilterAttribute](Using-LazyLoadFilterAttribute) to process all img-tags after your MVC controller has rendered the HTML.
+* use the [LazyLoadFilterAttribute](LazyLoadFilterAttribute) to process all img-tags after your MVC controller has rendered the HTML.
 
 ## Version overview
 * Use version 1.x for Umbraco 7
