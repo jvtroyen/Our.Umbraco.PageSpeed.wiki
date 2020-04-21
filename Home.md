@@ -18,3 +18,6 @@ BUT, you can only control the code of your own components. What about rich-text 
 ## Version overview
 * Use version 1.x for Umbraco 7
 * Use Version 2.x for Umbraco 8
+
+## Impact?
+What's the impact on processing time when processing the HTML? --> [Impact](Impact)
